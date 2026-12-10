@@ -1,6 +1,0 @@
-# phone-ssh-web
-Nouveau dépôt propre : interface web + fonction SSH standard.
-- Interface Flask basique pour exécuter des commandes SSH.
-- Fonction SSH qui se connecte et retourne la sortie.
-- Pas d'exploitation, pas d'attaque WhatsApp, pas de zero-day.
-- Pour usage éducatif / debug distant uniquement.
